@@ -1,5 +1,8 @@
-        <h1>Exercicio 1</h1>
-        <form method="post">
+@extends('layout')
+@section('titulo', 'Exercicio1')
+@section('conteudo')
+    <h1>Exercicio 1</h1>
+        <form method="post" action="/exer1resp">
             <div class="mb-3">
                 <label for="valor1" class="form-label">Informe o primeiro valor:</label>
                 <input type="number" id="valor1" name="valor1" class="form-control" required="">
@@ -9,4 +12,14 @@
                 <input type="number" id="valor2" name="valor2" class="form-control" required="">
             </div>
             <button type="submit" class="btn btn-primary">Enviar</button>
+            
         </form>
+        @isset($soma)
+            <p>Soma: {{$soma}} </p>
+        @endisset
+        <div>
+            <a href="exer2">
+                <button class="btn btn-primary">Próximo exercício</button>
+            </a>
+        </div>
+@endsection('conteudo')
