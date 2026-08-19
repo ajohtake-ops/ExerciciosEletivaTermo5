@@ -41,4 +41,90 @@ class ExerciciosController extends Controller
 
         return view('exer3',['multiplica' => $multiplica]);
     }
+
+    public function abrirFormExer4(){
+        return view('exer4');
+    }
+
+    public function respostaExer4(Request $request){
+        $valor1 = $request->valor1;
+        $valor2 = $request->valor2;
+
+        if($valor2 == 0){
+            return view('exer4',['divide' => "Não é possível fazer divisão por 0." ]);
+        }else{
+            $divide = $valor1 / $valor2;
+            return view('exer4',['divide' => $divide]);
+        }
+    }
+
+    public function abrirFormExer5(){
+        return view('exer5');
+    }
+
+    public function respostaExer5(Request $request){
+        $valor1 = $request->valor1;
+        $valor2 = $request->valor2;
+        $valor3 = $request->valor3;
+        $media = ($valor1 + $valor2 + $valor3) / 3;
+
+        return view('exer5',['media' => $media]);
+    }
+
+    public function abrirFormExer6(){
+        return view('exer6');
+    }
+
+    public function respostaExer6(Request $request){
+        $celsius = $request->celsius;
+        $converte =($celsius * 9 / 5) + 32;
+
+        return view('exer6',['converte' => $converte]);
+    }
+
+    public function abrirFormExer7(){
+        return view('exer7');
+    }
+
+    public function respostaExer7(Request $request){
+        $fah = $request->fah;
+        $converte = ($fah - 32) * (5 /9);
+
+        return view('exer7',['converte' => $converte]);
+    }   
+
+    public function abrirFormExer8(){
+        return view('exer8');
+    }
+
+    public function respostaExer8(Request $request){
+        $valor1 = $request->valor1;
+        $valor2 = $request->valor2;
+        $areaR = $valor1 * $valor2;
+
+        return view('exer8',['areaR' => $areaR]);
+    }
+
+    public function abrirFormExer9(){
+        return view('exer9');
+    }
+
+    public function respostaExer9(Request $request){
+        $valor1 = $request->valor1;
+        $areaC = M_PI * $valor1**2;
+
+        return view('exer9',['areaC' => $areaC]);
+    }
+
+    public function abrirFormExer10(){
+        return view('exer10');
+    }
+
+    public function respostaExer10(Request $request){
+        $valor1 = $request->valor1;
+        $valor2 = $request->valor2;
+        $perimetroR = 2 * ($valor1 + $valor2);
+
+        return view('exer10',['perimetroR' => $perimetroR]);
+    }
 }
