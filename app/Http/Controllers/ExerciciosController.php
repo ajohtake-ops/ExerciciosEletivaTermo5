@@ -127,4 +127,62 @@ class ExerciciosController extends Controller
 
         return view('exer10',['perimetroR' => $perimetroR]);
     }
+
+    public function abrirFormExer11(){
+        return view('exer11');
+    }
+
+    public function respostaExer11(Request $request){
+        $valor1 = $request->valor1;
+        $perimetroC =2 * M_PI * $valor1;
+
+        return view('exer11',['perimetroC' => $perimetroC]);
+    }
+    
+    public function abrirFormExer12(){
+        return view('exer12');
+    }
+
+    public function respostaExer12(Request $request){
+        $valor1 = $request->valor1;
+        $valor2 = $request->valor2;
+        $potencia = $valor1 ** $valor2;
+
+        return view('exer12',['potencia' => $potencia]);
+    }
+
+    public function abrirFormExer13(){
+        return view('exer13');
+    }
+
+    public function respostaExer13(Request $request){
+        $valor1 = $request->valor1;
+        $centimetro = $valor1 * 100;
+
+        return view('exer13',['centimetro' => $centimetro]);
+    }
+
+    public function abrirFormExer14(){
+        return view('exer14');
+    }
+
+    public function respostaExer14(Request $request){
+        $valor1 = $request->valor1;
+        $milha = $valor1 * 0.621371;
+
+        return view('exer14',['milha' => $milha]);
+    }
+
+    public function abrirFormExer15(){
+        return view('exer15');
+    }
+
+    public function respostaExer15(Request $request){
+        $peso = $request->peso;
+        $altura = $request->altura;
+
+        $imc = ($peso / ($altura**2));
+
+        return view('exer15',['imc' => $imc]);
+    }
 }

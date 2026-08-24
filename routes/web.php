@@ -46,3 +46,23 @@ Route::post('/exer9resp', [ExerciciosController::class, 'respostaExer9']);
 Route::get('/exer10', [ExerciciosController::class, 'abrirFormExer10']);
 
 Route::post('/exer10resp', [ExerciciosController::class, 'respostaExer10']);
+
+Route::get('/exer11', [ExerciciosController::class, 'abrirFormExer11']);
+
+Route::post('/exer11resp', [ExerciciosController::class, 'respostaExer11']);
+
+Route::get('/exer12', [ExerciciosController::class, 'abrirFormExer12']);
+
+Route::post('/exer12resp', [ExerciciosController::class, 'respostaExer12']);
+
+Route::get('/exer13', [ExerciciosController::class, 'abrirFormExer13']);
+
+Route::post('/exer13resp', [ExerciciosController::class, 'respostaExer13']);
+
+Route::get('/exer14', [ExerciciosController::class, 'abrirFormExer14']);
+
+Route::post('/exer14resp', [ExerciciosController::class, 'respostaExer14']);
+
+Route::get('/exer15', [ExerciciosController::class, 'abrirFormExer15']);
+
+Route::post('/exer15resp', [ExerciciosController::class, 'respostaExer15']);
