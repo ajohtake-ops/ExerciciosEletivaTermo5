@@ -185,4 +185,72 @@ class ExerciciosController extends Controller
 
         return view('exer15',['imc' => $imc]);
     }
+
+    public function abrirFormExer16(){
+        return view('exer16');
+    }
+
+    public function respostaExer16(Request $request){
+        $preco = $request->preco;
+        $percentual = $request->percentual;
+
+        $desc = $preco - ($preco * ($percentual/100));
+
+        return view('exer16',['desc' => $desc]);
+    }
+
+    public function abrirFormExer17(){
+        return view('exer17');
+    }
+
+    public function respostaExer17(Request $request){
+        $capital = $request->capital;
+        $taxa = $request->taxa;
+        $periodo = $request->periodo;
+        $jurosS = $capital * ($taxa/100) * $periodo;
+
+        return view('exer17',['jurosS' => $jurosS]);
+    }
+
+    public function abrirFormExer18(){
+        return view('exer18');
+    }
+
+    public function respostaExer18(Request $request){
+        $capital = $request->capital;
+        $taxa = $request->taxa;
+        $periodo = $request->periodo;
+        $jurosC = $capital * ((1 + $taxa) ** $periodo);
+
+        return view('exer18',['jurosC' => $jurosC]);
+    }
+    
+    public function abrirFormExer19(){
+        return view('exer19');
+    }
+
+    public function respostaExer19(Request $request){
+        $dia = $request->input('dia');
+        
+        $hora = $dia * 24;
+        $min = $hora * 60;
+        $seg = $min * 60;
+
+        $hms = "Horas: {$hora} | Minutos: {$min} | Segundos: {$seg}";
+
+        return view('exer19', ['hms' => $hms]);
+    }
+
+    public function abrirFormExer20(){
+        return view('exer20');
+    }
+
+    public function respostaExer20(Request $request){
+        $distancia = $request-> dist;
+        $tempo = $request-> temp;
+
+        $vm = $distancia / $tempo;
+
+        return view('exer20', ['vm' => $vm]);
+    }
 }
